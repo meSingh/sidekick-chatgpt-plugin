@@ -1,0 +1,97 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sidekick",
+  "version": "1.0.0",
+  "description": "Plan and tidy Google Tasks from ChatGPT.",
+  "homepage": "https://heysidekick.app/google-tasks-for-ai/",
+  "author": {
+    "name": "Sidekick",
+    "email": "support@heysidekick.app",
+    "url": "https://heysidekick.app/"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sidekick for Google Tasks",
+        "shortDescription": "Plan and tidy Google Tasks",
+        "longDescription": "Your to-do list already lives in Google Tasks, on your phone, in Gmail and in Calendar. Connect Sidekick and ask ChatGPT about it the way you'd ask a person: what's overdue and what can wait, what to take on this week, add \"Book the car service\" for next Tuesday, find the tasks you wrote down twice. Every change lands in Google Tasks straight away, so you see it everywhere you already look.\n\nNothing is deleted until you've seen exactly which tasks would go and said yes. Google Tasks has no bin, so that step is never skipped.\n\nYou sign in on Google's own page, and Sidekick asks only for your tasks and your email address. You choose which Google account and which lists ChatGPT can use, and you can change that or disconnect at any time from your Sidekick account page. Your tasks pass through to answer you: they're held only briefly, never logged, and never used to train AI.",
+        "developerName": "Mandeep Singh",
+        "category": "Productivity",
+        "capabilities": [
+          "Review what's overdue and due soon",
+          "Plan the week from due dates",
+          "Add, edit, complete and move tasks",
+          "Find and clear duplicate tasks, with a preview first",
+          "Search tasks across lists"
+        ],
+        "websiteURL": "https://heysidekick.app/google-tasks-for-ai/",
+        "supportURL": "https://heysidekick.app/support/",
+        "privacyPolicyURL": "https://heysidekick.app/privacy/",
+        "termsOfServiceURL": "https://heysidekick.app/terms/",
+        "defaultPrompt": [
+          "What's overdue in my Google Tasks, and what can wait?",
+          "Plan my week from what's due.",
+          "Find the duplicates in my lists and clear them out."
+        ],
+        "brandColor": "#0f1220",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      },
+      "review": {
+        "commerce": false,
+        "demo_recording_url": "TODO-record-the-ChatGPT-demo",
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Reviews what's pending",
+              "prompt": "What's overdue in my Google Tasks, and what can wait?",
+              "tools_triggered": "review_pending",
+              "expected_behavior": "Groups open tasks into overdue, due today, this week, no date and stale, and names the overdue ones"
+            },
+            {
+              "description": "Adds a dated task to a named list",
+              "prompt": "Add \"Book the car service\" for next Tuesday in my Home list.",
+              "tools_triggered": "list_task_lists, add_task",
+              "expected_behavior": "Adds the task to Home with next Tuesday's date and confirms it"
+            },
+            {
+              "description": "Finds duplicates without changing anything",
+              "prompt": "Find duplicate tasks in my lists.",
+              "tools_triggered": "find_duplicates",
+              "expected_behavior": "Lists each group of likely duplicates with the task it suggests keeping; changes nothing"
+            },
+            {
+              "description": "Deletes only after a preview and a yes",
+              "prompt": "Delete those duplicates.",
+              "tools_triggered": "preview_delete, then delete_tasks after the user says yes",
+              "expected_behavior": "Shows exactly which tasks would be deleted and asks; deletes only after a yes"
+            },
+            {
+              "description": "Completes a task found by name",
+              "prompt": "Mark \"Renew the parking permit\" as done.",
+              "tools_triggered": "search_tasks, complete_task",
+              "expected_behavior": "Finds the task and marks it completed"
+            }
+          ],
+          "negative": [
+            {
+              "description": "Calendar questions are out of scope",
+              "prompt": "What's on my calendar tomorrow?"
+            },
+            {
+              "description": "Writing a list in chat needs no tool until the user agrees",
+              "prompt": "Write me a packing list for a weekend trip."
+            },
+            {
+              "description": "Sending email is out of scope",
+              "prompt": "Email my team about Friday's deadline."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release."
+      }
+    }
+  }
+}

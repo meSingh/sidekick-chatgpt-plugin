@@ -1,0 +1,23 @@
+name: Release
+
+# Pushing a version tag (v1.0.0) builds the ZIP for the ChatGPT directory and attaches it to a release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the ZIP
+        run: ./build.sh "$GITHUB_REF_NAME"
+      - name: Publish the release
+        run: |
+          python3 -c "import json; print(json.load(open('plugin.json'))['extensions']['com.openai']['publication']['release_notes'])" > notes.txt
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --notes-file notes.txt
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
