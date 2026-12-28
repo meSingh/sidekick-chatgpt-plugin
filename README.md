@@ -57,7 +57,7 @@ More in [how Sidekick keeps your tasks safe](https://heysidekick.app/docs/ai/sec
 - `plugin.json`: the listing ChatGPT shows, with its test cases.
 - `mcp.json`: where the MCP server is and how ChatGPT signs in to it.
 - `skills/google-tasks/`: the skill that tells ChatGPT how to work with your tasks.
-- `build.sh`: packs those into the ZIP that is uploaded to OpenAI. Each [release](https://github.com/meSingh/sidekick-chatgpt-plugin/releases) carries one.
+- `build.sh`: packs those into the ZIP that is uploaded to OpenAI. Each [release](https://github.com/meSingh/google-tasks-for-chatgpt/releases) carries one.
 
 The MCP server itself is a hosted service; its code is not in this repository.
 
