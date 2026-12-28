@@ -39,7 +39,7 @@
       },
       "review": {
         "commerce": false,
-        "demo_recording_url": "TODO-record-the-ChatGPT-demo",
+        "demo_recording_url": "https://youtu.be/mjc99i516po",
         "test_cases": {
           "positive": [
             {
