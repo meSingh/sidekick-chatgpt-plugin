@@ -3,9 +3,9 @@
 ![Google Tasks for ChatGPT, a plugin and MCP server by Sidekick](.github/banner.png)
 
 <p align="center">
-  <a href="https://heysidekick.app/docs/ai/connect/chatgpt/"><img src=".github/connect.svg" alt="Connect to ChatGPT" height="40"></a>
+  <a href="https://heysidekick.app/docs/ai/connect/chatgpt/?utm_source=github-chatgpt-plugin"><img src=".github/connect.svg" alt="Connect to ChatGPT" height="40"></a>
   &nbsp;
-  <a href="https://heysidekick.app/docs/ai/quickstart/"><img src=".github/quickstart.svg" alt="Quick start" height="40"></a>
+  <a href="https://heysidekick.app/docs/ai/quickstart/?utm_source=github-chatgpt-plugin"><img src=".github/quickstart.svg" alt="Quick start" height="40"></a>
 </p>
 
 Manage your Google Tasks by asking. ChatGPT tells you what's overdue and what can wait, plans your week from what's due, adds and reschedules tasks, and clears out the ones you wrote down twice. Every change lands in Google Tasks straight away, so it's there in Gmail, Calendar and on your phone.
@@ -31,7 +31,7 @@ The plugin is in review for ChatGPT's directory. Until it's listed, add the MCP 
 
 3. Sign in on Google's own page and choose which lists ChatGPT can use.
 
-The [ChatGPT guide](https://heysidekick.app/docs/ai/connect/chatgpt/) has the steps with more detail. The same server works in Claude, Cursor, Codex and other MCP apps: see the [quick start](https://heysidekick.app/docs/ai/quickstart/).
+The [ChatGPT guide](https://heysidekick.app/docs/ai/connect/chatgpt/?utm_source=github-chatgpt-plugin) has the steps with more detail. The same server works in Claude, Cursor, Codex and other MCP apps: see the [quick start](https://heysidekick.app/docs/ai/quickstart/?utm_source=github-chatgpt-plugin).
 
 ## What it can do
 
@@ -41,7 +41,7 @@ The [ChatGPT guide](https://heysidekick.app/docs/ai/connect/chatgpt/) has the st
 | Change | `add_task`, `create_task_list`, `update_task`, `complete_task`, `reopen_task`, `move_task` |
 | Delete, in two steps | `preview_delete`, then `delete_tasks` after you say yes |
 
-Each one is described in the [tools reference](https://heysidekick.app/docs/ai/tools/).
+Each one is described in the [tools reference](https://heysidekick.app/docs/ai/tools/?utm_source=github-chatgpt-plugin).
 
 ## Your data
 
@@ -50,7 +50,7 @@ Each one is described in the [tools reference](https://heysidekick.app/docs/ai/t
 - Your tasks pass through to answer you: they're held only briefly, never logged, and never used to train AI.
 - Deletes are shown to you first and only happen after you say yes.
 
-More in [how Sidekick keeps your tasks safe](https://heysidekick.app/docs/ai/security/) and the [privacy policy](https://heysidekick.app/privacy/).
+More in [how Sidekick keeps your tasks safe](https://heysidekick.app/docs/ai/security/?utm_source=github-chatgpt-plugin) and the [privacy policy](https://heysidekick.app/privacy/?utm_source=github-chatgpt-plugin).
 
 ## In this repository
 
@@ -63,13 +63,13 @@ The MCP server itself is a hosted service; its code is not in this repository.
 
 ## More from Sidekick
 
-- [Google Tasks for AI](https://heysidekick.app/google-tasks-for-ai/): the same server for every AI app.
-- [Sidekick for Claude](https://github.com/meSingh/sidekick-claude-plugin): the Claude plugin.
-- [Google Tasks for Mac](https://heysidekick.app/google-tasks-for-mac/): your tasks as floating cards on the desktop.
+- [Google Tasks for AI](https://heysidekick.app/google-tasks-for-ai/?utm_source=github-chatgpt-plugin): the same server for every AI app.
+- [Google Tasks for Claude](https://heysidekick.app/r/claude-plugin/): the same in Claude, from its directory.
+- [Google Tasks for Mac](https://heysidekick.app/google-tasks-for-mac/?utm_source=github-chatgpt-plugin): your tasks as floating cards on the desktop.
 
 ## Help
 
-Questions and problems: [heysidekick.app/support](https://heysidekick.app/support/), or open an issue here.
+Questions and problems: [heysidekick.app/support](https://heysidekick.app/support/?utm_source=github-chatgpt-plugin), or open an issue here.
 
 ## Licence
 
